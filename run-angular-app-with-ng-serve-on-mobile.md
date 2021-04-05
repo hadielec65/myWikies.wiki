@@ -1,13 +1,17 @@
-use this command:
+از دستور زیر استفاده کنید برای بیلد پروژه آنگولار خود:
 
 _`ng serve --host 192.168.1.75`_
 
-192.168.1.75 ===> is your ip address system
+192.168.1.75 ===> آی پی سیستم شما است
 
-then, after complete ng serve proccess , 
+بعد اتمام کار دستور بالا و بیلد موفق پروژه مرورگر گوشی موبایل خود را باز نمایید و آدرس زیر را بزنید
+
+ http://192.168.1.75:4200
+
+همچنین اگر پروزه را در حالت production بیلد کرده اید یا بیلد معمولی کرده اید، منظور اینکه اگر دسترسی به فایل های تولید شده جاوا اسکریپت نهایی داردی، میتوانید با استفاده ا ز کد زیر یک سرور بسازید و آن را run کنید
 
 _`http-server -p 8080 -c-1 ../API/wwwroot`_
 
-../API/wwwroot====> is your dist files address location
+../API/wwwroot====> آدرس مسیر فایل های جاوا اسکریپت تولید شده توسط آنگولار است
 
-attention that you must install http-server with npm as globaly.
+توجه بفرمایید که باید قبل از آن ، بوسیله npm پکیج http-server را نصب نمایید
